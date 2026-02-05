@@ -1,0 +1,323 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f7fb;
+  --ink: #17212f;
+  --muted: #5c6b82;
+  --primary: #4b5cff;
+  --primary-dark: #2f3ad6;
+  --soft: #eef0ff;
+  --card: #ffffff;
+  --line: #e2e6f0;
+  --accent: #ffd36a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background: var(--primary);
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.brand-name {
+  font-weight: 700;
+}
+
+.brand-tagline {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.primary-btn,
+.ghost-btn {
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 12px 24px rgba(75, 92, 255, 0.25);
+}
+
+.primary-btn:hover {
+  background: var(--primary-dark);
+}
+
+.ghost-btn {
+  background: white;
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 64px;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 3vw, 3.3rem);
+  margin: 16px 0;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 520px;
+}
+
+.pill {
+  display: inline-block;
+  background: var(--soft);
+  color: var(--primary);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 24px 0 32px;
+}
+
+.hero-meta {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.hero-meta h3 {
+  font-size: 1.6rem;
+}
+
+.hero-card {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 24px 40px rgba(14, 22, 36, 0.1);
+}
+
+.card-header {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+}
+
+.task {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 16px;
+  padding: 12px 0;
+  align-items: center;
+}
+
+.status {
+  background: var(--soft);
+  color: var(--primary);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 16px;
+}
+
+.mentor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mentor img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.partners {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  margin-top: 16px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.section-title {
+  margin-bottom: 32px;
+}
+
+.section-title h2 {
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  margin-top: 12px;
+}
+
+.experience-grid,
+.program-cards,
+.course-grid,
+.testimonial-grid,
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.experience article,
+.program-card,
+.course-grid article,
+.testimonial-grid article,
+.pricing-cards article {
+  background: var(--card);
+  padding: 24px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+}
+
+.program-card ul,
+.pricing-cards ul {
+  list-style: none;
+  margin: 16px 0;
+  color: var(--muted);
+}
+
+.program-card li,
+.pricing-cards li {
+  margin-bottom: 8px;
+}
+
+.program-card.highlight,
+.pricing-cards .highlight {
+  border: 2px solid var(--primary);
+  box-shadow: 0 18px 32px rgba(75, 92, 255, 0.18);
+}
+
+.courses span {
+  display: block;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.testimonials p {
+  color: var(--muted);
+}
+
+.pricing .price {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 12px 0 16px;
+}
+
+.price span {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.site-footer {
+  margin-top: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  border-top: 1px solid var(--line);
+  padding-top: 32px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  display: block;
+  text-decoration: none;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-nav {
+    flex-wrap: wrap;
+  }
+
+  .card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
